@@ -1,0 +1,95 @@
+ {
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": {
+      "country": {
+        "code": "IND"
+      },
+      "city": {
+        "code": "std:040"
+      }
+    },
+    "timestamp": "2025-09-28T11:02:37.715Z",
+    "bap_id": "preprod.ticketsandguides.com",
+    "transaction_id": "48036c40-2d82-42de-a270-309d333dee18",
+    "message_id": "da3aa2b1-4861-4b93-a3a9-55cbf995f866",
+    "version": "2.0.0",
+    "action": "search",
+    "bap_uri": "https://preprod.ticketsandguides.com/bapl",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "intent": {
+      "category": {
+        "descriptor": {
+          "code": "CULTURE_HERITAGE"
+        }
+      },
+      "fulfillment": {
+        "stops": [
+          {
+            "type": "START",
+            "location": {
+              "city": {
+                "code": "std:040"
+              }
+            },
+            "time": {
+              "range": {
+                "start": "2025-09-29T04:41:16.000Z",
+                "end": "2025-09-30T04:41:16.000Z"
+              }
+            }
+          }
+        ],
+        "vehicle": {
+          "category": "SITE"
+        }
+      },
+      "payment": {
+        "collected_by": "BAP"
+      },
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BAP_TERMS",
+            "name": "BAP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": {
+                "code": "BUYER_FINDER_FEES_PERCENTAGE"
+              },
+              "value": "1"
+            },
+            {
+              "descriptor": {
+                "code": "BUYER_FINDER_FEES_TYPE"
+              },
+              "value": "percent"
+            },
+            {
+              "descriptor": {
+                "code": "STATIC_TERMS"
+              },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_BASIS"
+              },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_WINDOW"
+              },
+              "value": "P30D"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": { "country": { "code": "IND" }, "city": { "code": "std:040" } },
+    "timestamp": "2025-09-28T11:17:50.805Z",
+    "bap_id": "preprod.ticketsandguides.com",
+    "transaction_id": "f4c9ee8d-b1d1-4f6f-a56e-e15479538607",
+    "message_id": "113eb69d-8090-4dd5-9e8c-1e60fd6a7160",
+    "version": "2.0.0",
+    "action": "on_select",
+    "bap_uri": "https://preprod.ticketsandguides.com/bapl",
+    "bpp_id": "preprodseller.ondc.mondee.com",
+    "bpp_uri": "https://preprodseller.ondc.mondee.com",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order": {
+      "items": [
+        {
+          "id": "9d8f755b004445bcbf5abf72f1a07a15",
+          "descriptor": {
+            "name": " Hyderabad city tour with guide & lunch in private car for a heritage experience",
+            "code": "ENTRY_PASS",
+            "short_desc": " Hyderabad city tour with guide & lunch in private car for a heritage experience",
+            "long_desc": "Explore Hyderabad's rich heritage with a guided city tour and private lunch!",
+            "images": [
+              {
+                "url": "https://res.cloudinary.com/dddd9bezd/video/upload/v1752577089/images/Viator684a15b4f74331611e9bd568-f1be95ba-4574-4e40-95b7-c08c24fac547-1752577086828.mp4",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/8c.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/45.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/4d.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/b0.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/a8.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/4e.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/aa.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/d1.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/79.jpg",
+                "size_type": "md"
+              }
+            ]
+          },
+          "location_ids": ["L57UXYRZET4"],
+          "category_ids": ["C7", "C1"],
+          "price": { "currency": "INR", "value": "11440.78" },
+          "time": { "label": "VALIDITY", "duration": "P2D" },
+          "fulfillment_ids": ["FRF1WWZ9EH8"],
+          "cancellation_terms": [{ "cancellation_eligible": true }],
+          "quantity": { "selected": { "count": 2 } },
+          "xinput": {
+            "head": {
+              "descriptor": { "name": "Additional Details" },
+              "index": { "min": 0, "cur": 0, "max": 0 },
+              "headings": ["ADDITIONAL_DETAILS"]
+            },
+            "form": {
+              "id": "F8JN0KWGGWZ",
+              "mime_type": "text/html",
+              "url": "https://tomato-prod-files.s3.amazonaws.com/forms/f4c9ee8d-b1d1-4f6f-a56e-e15479538607/9d8f755b004445bcbf5abf72f1a07a15/F8JN0KWGGWZ.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250928T111758Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Credential=AKIAZ2XWVRNUAXFFGKHZ%2F20250928%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=3397a2724b48849e2dc3b5c51a6e3a712f1a54b342d6279f3f66609b6eea94d5",
+              "resubmit": false,
+              "multiple_sumbissions": false
+            },
+            "required": true
+          }
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": "FRF1WWZ9EH8",
+          "type": "PLAN",
+          "stops": [
+            {
+              "type": "START",
+              "instructions": {
+                "additional_desc": {
+                  "url": "https://ondc-official.github.io/mobility-specification/",
+                  "content_type": "text/plain"
+                }
+              },
+              "time": { "timestamp": "2025-09-29T09:00:00.000Z" }
+            }
+          ],
+          "agent": {
+            "organization": {
+              "contact": { "phone": "", "email": "experiences@aarna.global" }
+            }
+          },
+          "vehicle": { "category": "SITE" },
+          "experienceId": "9d8f755b004445bcbf5abf72f1a07a15"
+        }
+      ],
+      "provider": {
+        "id": "e9bcad46-88ca-4952-9e97-5bc9c9493093",
+        "descriptor": {
+          "name": "Unreserved Entry Pass",
+          "images": [
+            {
+              "url": "https://bombaytrooper.com/wp-content/uploads/2024/04/0_yGBBhx693nFddxTs.png",
+              "size_type": "xs"
+            }
+          ]
+        },
+        "locations": [
+          {
+            "id": "LBOKWLIZSP9",
+            "gps": "78.29879, 17.358658",
+            "descriptor": {
+              "name": " Hyderabad city tour with guide & lunch in private car for a heritage experience",
+              "short_desc": "Explore Hyderabad's rich heritage with a guided city tour and private lunch!",
+              "additional_desc": {
+                "url": "https://api.unreserved-entry-pass.com/sites/additional-info",
+                "content_type": "text/plain"
+              },
+              "images": [
+                {
+                  "url": "https://res.cloudinary.com/dddd9bezd/video/upload/v1753449885/images/Viator684a15b4f74331611e9bd568-b74b21bf-ca96-4ac5-9705-3ee4b37aa6c1-1753449882916.mp4",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/8c.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/45.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/4d.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/b0.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/a8.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/4e.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/aa.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/d1.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/79.jpg",
+                  "size_type": "md"
+                }
+              ]
+            },
+            "rating": "5",
+            "experienceId": "9d8f755b004445bcbf5abf72f1a07a15"
+          }
+        ]
+      },
+      "cancellation_terms": [
+        {
+          "cancellation_fee": { "percentage": "10" },
+          "fulfillment_state": { "descriptor": { "code": "CONFIRMED" } },
+          "cancel_by": { "label": "DURATION", "duration": "PT1H30M" }
+        },
+        {
+          "cancellation_fee": { "percentage": "15" },
+          "fulfillment_state": { "descriptor": { "code": "COMPLETED" } },
+          "cancel_by": { "label": "DURATION", "duration": "PT1H" }
+        },
+        {
+          "external_ref": {
+            "mimetype": "text/html",
+            "url": "https://api.unreserved-entry-pass.com/beckn/tnc.html"
+          },
+          "cancellation_eligible": true
+        }
+      ],
+      "replacement_terms": [
+        {
+          "external_ref": {
+            "mimetype": "text/html",
+            "url": "https://api.unreserved-entry-pass.com/beckn/replacement.html"
+          }
+        }
+      ],
+      "quote": {
+        "breakup": [
+          {
+            "title": "BASE_FARE",
+            "item": {
+              "id": "9d8f755b004445bcbf5abf72f1a07a15",
+              "price": { "currency": "INR", "value": "11770" },
+              "quantity": { "selected": { "count": 2 } }
+            },
+            "price": { "currency": "INR", "value": "23540" }
+          }
+        ],
+        "price": { "currency": "INR", "value": "23540" }
+      }
+    }
+  }
+}

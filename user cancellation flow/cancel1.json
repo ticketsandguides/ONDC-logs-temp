@@ -1,0 +1,21 @@
+{
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": { "country": { "code": "IND" }, "city": { "code": "std:040" } },
+    "timestamp": "2025-09-28T12:56:23.874Z",
+    "bap_id": "preprod.ticketsandguides.com",
+    "transaction_id": "82785bc2-fea4-4664-b862-586cba084112",
+    "message_id": "e97c9821-92b9-44c7-846e-ebb4bf239867",
+    "version": "2.0.0",
+    "action": "cancel",
+    "bap_uri": "https://preprod.ticketsandguides.com/bapl",
+    "bpp_id": "preprodseller.ondc.mondee.com",
+    "bpp_uri": "https://preprodseller.ondc.mondee.com",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order_id": "01",
+    "cancellation_reason_id": "000",
+    "descriptor": { "name": "Ride Cancellation", "code": "SOFT_CANCEL" }
+  }
+}

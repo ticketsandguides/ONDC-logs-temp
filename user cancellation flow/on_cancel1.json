@@ -1,0 +1,453 @@
+{
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": {
+      "country": {
+        "code": "IND"
+      },
+      "city": {
+        "code": "std:040"
+      }
+    },
+    "timestamp": "2025-09-28T12:56:23.874Z",
+    "bap_id": "preprod.ticketsandguides.com",
+    "transaction_id": "82785bc2-fea4-4664-b862-586cba084112",
+    "message_id": "e97c9821-92b9-44c7-846e-ebb4bf239867",
+    "version": "2.0.0",
+    "action": "on_cancel",
+    "bap_uri": "https://preprod.ticketsandguides.com/bapl",
+    "bpp_id": "preprodseller.ondc.mondee.com",
+    "bpp_uri": "https://preprodseller.ondc.mondee.com",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order": {
+      "id": "01",
+      "status": "SOFT_CANCEL",
+      "items": [
+        {
+          "id": "9d8f755b004445bcbf5abf72f1a07a15",
+          "descriptor": {
+            "name": " Hyderabad city tour with guide & lunch in private car for a heritage experience",
+            "code": "ENTRY_PASS",
+            "short_desc": " Hyderabad city tour with guide & lunch in private car for a heritage experience",
+            "long_desc": "Explore Hyderabad's rich heritage with a guided city tour and private lunch!",
+            "images": [
+              {
+                "url": "https://res.cloudinary.com/dddd9bezd/video/upload/v1752577089/images/Viator684a15b4f74331611e9bd568-f1be95ba-4574-4e40-95b7-c08c24fac547-1752577086828.mp4",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/8c.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/45.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/4d.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/b0.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/a8.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/4e.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/aa.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/d1.jpg",
+                "size_type": "md"
+              },
+              {
+                "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/79.jpg",
+                "size_type": "md"
+              }
+            ]
+          },
+          "location_ids": [
+            "L57UXYRZET4"
+          ],
+          "category_ids": [
+            "C7",
+            "C1"
+          ],
+          "price": {
+            "currency": "INR",
+            "value": "11440.78"
+          },
+          "time": {
+            "label": "VALIDITY",
+            "duration": "P2D"
+          },
+          "fulfillment_ids": [
+            "FRF1WWZ9EH8"
+          ],
+          "cancellation_terms": [
+            {
+              "cancellation_eligible": true
+            }
+          ],
+          "quantity": {
+            "selected": {
+              "count": 2
+            }
+          }
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": "FRF1WWZ9EH8",
+          "type": "PLAN",
+          "stops": [
+            {
+              "type": "START",
+              "instructions": {
+                "additional_desc": {
+                  "url": "https://ondc-official.github.io/mobility-specification/",
+                  "content_type": "text/plain"
+                }
+              },
+              "time": {
+                "timestamp": "2025-09-29T09:00:00.000Z"
+              },
+              "authorization": {
+                "type": "QR",
+                "token": "iVBORw0KGgoAAAANSUhEUgAAAMgAAADIAQAAAACFI5MzAAABc0lEQVR4Xu2WS47EIAxELXEtJK6OxLUs9bxy5pPMZzXUDkQnit8C2xRFx+uvEd8Dn+OQQzQO+QeZES3bYr5WfZjIYq7sAyCm6SGzLRaONpWDHj6SEX1MFewl66VSVauRCPY2e4wcz45uJRLF+hg/tLOPFKVMsrhWN5HJnrFr6mbwnsNEMgbRbFJJ7yO/Kt1Mep3gGWwdPVXIQkqEqZm98RguUirHjOpozbtCthJF6SocGQ59mcj7llUOvBVzkESIYAosy5g3hWwldaqkEU05rYlc6kMdHCzdHIo5CBngegAOL7CAgyBxqRzFq6PVWgspF6/TiyD706t2ErwIH5L9aXEl4yEsKaFXV1VpIQPB+RRXBtq3p8NuJDSyXRuW8iMb0ZA2kjSa6jYRXeK0lHamWnrv9VayNKlUTo4hPZx8KyGgOPumZO4ZbCfIEHVcTrGMhAs26o8d+rARpn66oJqc1kTUxiWbrcZyykzk13HIIRqH7CZvpi6C9oHh15cAAAAASUVORK5CYII=",
+                "valid_to": "2025-10-28T12:54:49.812755354Z",
+                "status": "UNCLAIMED"
+              }
+            }
+          ],
+          "agent": {
+            "organization": {
+              "contact": {
+                "phone": "",
+                "email": "experiences@aarna.global"
+              }
+            }
+          },
+          "vehicle": {
+            "category": "SITE"
+          },
+          "experienceId": "9d8f755b004445bcbf5abf72f1a07a15",
+          "state": {
+            "descriptor": {
+              "code": "CONFIRMED"
+            }
+          }
+        }
+      ],
+      "provider": {
+        "id": "e9bcad46-88ca-4952-9e97-5bc9c9493093",
+        "descriptor": {
+          "name": "Unreserved Entry Pass",
+          "images": [
+            {
+              "url": "https://bombaytrooper.com/wp-content/uploads/2024/04/0_yGBBhx693nFddxTs.png",
+              "size_type": "xs"
+            }
+          ]
+        },
+        "locations": [
+          {
+            "id": "LBOKWLIZSP9",
+            "gps": "78.29879, 17.358658",
+            "descriptor": {
+              "name": " Hyderabad city tour with guide & lunch in private car for a heritage experience",
+              "short_desc": "Explore Hyderabad's rich heritage with a guided city tour and private lunch!",
+              "additional_desc": {
+                "url": "https://api.unreserved-entry-pass.com/sites/additional-info",
+                "content_type": "text/plain"
+              },
+              "images": [
+                {
+                  "url": "https://res.cloudinary.com/dddd9bezd/video/upload/v1753449885/images/Viator684a15b4f74331611e9bd568-b74b21bf-ca96-4ac5-9705-3ee4b37aa6c1-1753449882916.mp4",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/8c.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/45.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/06/6b/9c/4d.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/b0.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/a8.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/4e.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/aa.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/37/08/d1.jpg",
+                  "size_type": "md"
+                },
+                {
+                  "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/71/17/79.jpg",
+                  "size_type": "md"
+                }
+              ]
+            },
+            "rating": "5",
+            "experienceId": "9d8f755b004445bcbf5abf72f1a07a15"
+          }
+        ]
+      },
+      "cancellation_terms": [
+        {
+          "cancellation_fee": {
+            "percentage": "10"
+          },
+          "fulfillment_state": {
+            "descriptor": {
+              "code": "CONFIRMED"
+            }
+          },
+          "cancel_by": {
+            "label": "DURATION",
+            "duration": "PT1H30M"
+          }
+        },
+        {
+          "cancellation_fee": {
+            "percentage": "15"
+          },
+          "fulfillment_state": {
+            "descriptor": {
+              "code": "COMPLETED"
+            }
+          },
+          "cancel_by": {
+            "label": "DURATION",
+            "duration": "PT1H"
+          }
+        },
+        {
+          "external_ref": {
+            "mimetype": "text/html",
+            "url": "https://api.unreserved-entry-pass.com/beckn/tnc.html"
+          },
+          "cancellation_eligible": true
+        }
+      ],
+      "replacement_terms": [
+        {
+          "external_ref": {
+            "mimetype": "text/html",
+            "url": "https://api.unreserved-entry-pass.com/beckn/replacement.html"
+          }
+        }
+      ],
+      "billing": {
+        "name": "test user",
+        "email": "testuser@test.com",
+        "phone": "+91-1234567890"
+      },
+      "quote": {
+        "breakup": [
+          [
+            {
+              "title": "BASE_FARE",
+              "item": {
+                "id": "9d8f755b004445bcbf5abf72f1a07a15",
+                "price": {
+                  "currency": "INR",
+                  "value": "11526.94"
+                },
+                "quantity": {
+                  "selected": {
+                    "count": 2
+                  }
+                }
+              },
+              "price": {
+                "currency": "INR",
+                "value": "23053.88"
+              }
+            }
+          ],
+          {
+            "title": "REFUND",
+            "item": {
+              "id": "9d8f755b004445bcbf5abf72f1a07a15",
+              "price": {
+                "currency": "INR",
+                "value": "-11526.94"
+              },
+              "quantity": {
+                "selected": {
+                  "count": 2
+                }
+              }
+            },
+            "price": {
+              "currency": "INR",
+              "value": "-23053.88"
+            }
+          }
+        ],
+        "price": {
+          "currency": "INR",
+          "value": "-23053.88"
+        }
+      },
+      "payments": [
+        {
+          "collected_by": "BAP",
+          "status": "PAID",
+          "type": "PRE-ORDER",
+          "params": {
+            "transaction_id": "7850df6d-4f2b-403e-8a91-a6f08e5d8b87",
+            "currency": "INR",
+            "amount": "23053.88"
+          }
+        }
+      ],
+      "tags": [
+        {
+          "descriptor": {
+            "code": "BAP_TERMS",
+            "name": "BAP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": {
+                "code": "BUYER_FINDER_FEES_PERCENTAGE"
+              },
+              "value": "1"
+            },
+            {
+              "descriptor": {
+                "code": "BUYER_FINDER_FEES_TYPE"
+              },
+              "value": "percent"
+            },
+            {
+              "descriptor": {
+                "code": "STATIC_TERMS"
+              },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_BASIS"
+              },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_WINDOW"
+              },
+              "value": "P30D"
+            }
+          ]
+        },
+        {
+          "descriptor": {
+            "code": "BPP_TERMS",
+            "name": "BPP Terms of Engagement"
+          },
+          "display": false,
+          "list": [
+            {
+              "descriptor": {
+                "code": "BUYER_FINDER_FEES_PERCENTAGE"
+              },
+              "value": "1"
+            },
+            {
+              "descriptor": {
+                "code": "BUYER_FINDER_FEES_TYPE"
+              },
+              "value": "percent"
+            },
+            {
+              "descriptor": {
+                "code": "STATIC_TERMS"
+              },
+              "value": "https://api.example-bap.com/booking/terms"
+            },
+            {
+              "descriptor": {
+                "code": "MANDATORY_ARBITRATION"
+              },
+              "value": "true"
+            },
+            {
+              "descriptor": {
+                "code": "COURT_JURISDICTION"
+              },
+              "value": "std:011"
+            },
+            {
+              "descriptor": {
+                "code": "DELAY_INTEREST"
+              },
+              "value": "2.5 %"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_AMOUNT"
+              },
+              "value": "7 INR"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_TYPE"
+              },
+              "value": "upi"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_BANK_CODE"
+              },
+              "value": "XXXXXXXX"
+            },
+            {
+              "descriptor": {
+                "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+              },
+              "value": "xxxxxxxxxxxxxx"
+            }
+          ]
+        }
+      ],
+      "created_at": "2025-09-28T12:54:49.812Z",
+      "updated_at": "2025-09-28T12:54:49.812Z",
+      "cancellation": {
+        "cancelled_by": "CONSUMER",
+        "reason": {
+          "descriptor": {
+            "code": "000"
+          }
+        }
+      }
+    }
+  }
+}

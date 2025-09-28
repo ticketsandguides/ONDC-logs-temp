@@ -1,0 +1,21 @@
+{
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": { "country": { "code": "IND" }, "city": { "code": "std:011" } },
+    "timestamp": "2025-09-28T13:32:16.966Z",
+    "bap_id": "preprod.ticketsandguides.com",
+    "transaction_id": "db182245-94f3-453b-9dcd-f22aa6b9d76e",
+    "message_id": "f1b2f8c6-0f80-4532-9585-9ac7032cc46c",
+    "version": "2.0.0",
+    "action": "cancel",
+    "bap_uri": "https://preprod.ticketsandguides.com/bapl",
+    "bpp_id": "pilotasi.paygov.org.in",
+    "bpp_uri": "https://pilotasi.paygov.org.in",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order_id": "P_6CA3547420250909230120900",
+    "cancellation_reason_id": "000",
+    "descriptor": { "name": "Ride Cancellation", "code": "CONFIRM_CANCEL" }
+  }
+}

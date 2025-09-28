@@ -1,0 +1,17 @@
+{
+  "context": {
+    "domain": "ONDC:TRV14",
+    "location": { "country": { "code": "IND" }, "city": { "code": "std:040" } },
+    "timestamp": "2025-09-28T11:54:30.066Z",
+    "bap_id": "preprod.ticketsandguides.com",
+    "transaction_id": "f4c9ee8d-b1d1-4f6f-a56e-e15479538607",
+    "message_id": "96e6c2da-0622-42e5-9d08-f96c66cba216",
+    "version": "2.0.0",
+    "action": "status",
+    "bap_uri": "https://preprod.ticketsandguides.com/bapl",
+    "bpp_id": "preprodseller.ondc.mondee.com",
+    "bpp_uri": "https://preprodseller.ondc.mondee.com",
+    "ttl": "PT30S"
+  },
+  "message": { "order_id": "01" }
+}
